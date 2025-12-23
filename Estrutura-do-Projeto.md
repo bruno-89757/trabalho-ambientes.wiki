@@ -2,17 +2,18 @@
 
 O projeto TP2 – Escola de Condução tem a seguinte organização:
 
-trabalho-ambientes/
+```text
+TP2-Escola-Conducao/
 │
-├── main.py # Menu principal e integração de todos os módulos
-├── models.py # Classes principais: Aluno, Instrutor, Veículo, Aula
-├── crud_aluno.py # Funções CRUD para alunos
-├── crud_instrutor.py # Funções CRUD para instrutores
-├── crud_veiculo.py # Funções CRUD para veículos
-├── crud_aula.py # Funções CRUD para aulas
-├── auth.py # Login e autenticação
-├── README.md # Informação geral do projeto
-└── .git/ # Repositório Git local
+├── main.py           # Menu principal e integração de todos os módulos
+├── models.py         # Classes principais (Aluno, Instrutor, Veículo, Aula)
+├── crud_aluno.py     # Funções CRUD para gestão de alunos
+├── crud_instrutor.py # Funções CRUD para gestão de instrutores
+├── crud_veiculo.py   # Funções CRUD para gestão de veículos
+├── crud_aula.py      # Funções CRUD para gestão de aulas
+├── auth.py           # Sistema de login e autenticação
+├── README.md         # Documentação do projeto
+└── .git/             # Repositório Git local
 
 markdown
 Copiar código
