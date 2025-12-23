@@ -14,6 +14,7 @@ TP2-Escola-Conducao/
 ├── auth.py           # Sistema de login e autenticação
 ├── README.md         # Documentação do projeto
 └── .git/             # Repositório Git local
+```
 
 markdown
 Copiar código
