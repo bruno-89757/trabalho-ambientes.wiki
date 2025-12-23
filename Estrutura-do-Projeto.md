@@ -16,9 +16,6 @@ TP2-Escola-Conducao/
 └── .git/             # Repositório Git local
 ```
 
-markdown
-Copiar código
-
 ## Breve descrição dos ficheiros
 
 - **main.py**: Contém o menu principal e integra todos os módulos (CRUD e login).  
